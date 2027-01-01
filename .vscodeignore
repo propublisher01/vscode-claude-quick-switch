@@ -7,3 +7,4 @@ DEVELOPMENT.md
 .gitignore
 *.vsix
 test/**
+.github/**

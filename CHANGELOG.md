@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.1
+
+- A "Sponsor" button (VS Code extension page) and a support link in the
+  README, pointing to Buy Me a Coffee.
+
 ## 1.4.0
 
 - **Usage in the status bar**: the active account's usage (`· 42%`), yellow from 80%, red from 95%; the tooltip shows the 5-hour session and weekly limits with their reset times, and the plan.

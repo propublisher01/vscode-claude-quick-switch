@@ -1,5 +1,7 @@
 # Claude Quick Switch
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/propublisher)
+
 Switch between multiple **Claude Code** accounts in two clicks, right from the VS Code status bar.
 
 Personal and work subscriptions, several organizations, a second account for when you hit your usage limit: no more `/logout` → `/login` → browser → back again.
@@ -64,6 +66,10 @@ Each profile keeps a copy of this data in SecretStorage and restores it when you
 - A saved sign-in expires if the account isn't used for a while (about a week): the account list shows how long each one remains valid, and *Sign in again* renews it.
 - Should an older Claude Code session (e.g. an old `claude` in a terminal) keep the previous account and overwrite the sign-in, the extension detects it and helps you fix it.
 - Relies on Claude Code's internal file format, which may change in future versions.
+
+## Support
+
+Claude Quick Switch is free and open source, maintained alongside my work at a small web agency. If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/propublisher) ☕ — it helps me keep it working as Claude Code evolves.
 
 ## Disclaimer
 

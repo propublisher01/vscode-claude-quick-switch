@@ -2,7 +2,7 @@
   "name": "claude-quick-switch",
   "displayName": "%displayName%",
   "description": "%description%",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "publisher": "proPublisher",
   "license": "MIT",
   "engines": {
@@ -25,6 +25,9 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/propublisher01/vscode-claude-quick-switch.git"
+  },
+  "sponsor": {
+    "url": "https://buymeacoffee.com/propublisher"
   },
   "activationEvents": [
     "onStartupFinished"
